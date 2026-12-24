@@ -263,6 +263,10 @@ Four times the buttons, four times the fun!
 
 Feel free to tweak the main.sh script to handle other button presses. I've included a press-and-hold.sh script as an example, which lets you configure one of the buttons to launch xovi if you hold it for 3 seconds.
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/tripletap](https://support.scottlabs.io/p/tripletap).
+
 ## License
 Copyright (C) 2025 Mitchell Scott
 
